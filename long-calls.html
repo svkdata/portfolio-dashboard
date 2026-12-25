@@ -39,7 +39,7 @@
   <div id="topbar-left">
     <span>📊</span>
     <span id="topbar-title">Long Call Opportunities</span>
-    <span id="topbar-ts">Adhoc Run · 2026-12-17 22:35 ET</span>
+    <span id="topbar-ts">Adhoc Run · 2026-12-24 22:14 ET</span>
   </div>
   <div id="topbar-right">
     <a href="index.html" style="color:#38bdf8;text-decoration:none;font-size:12px;font-weight:600;border:1px solid #1e3a5f;padding:4px 10px;border-radius:6px;white-space:nowrap;">📊 Main Dashboard →</a><a href="signals.html" style="color:#38bdf8;text-decoration:none;font-size:12px;font-weight:600;border:1px solid #1e3a5f;padding:4px 10px;border-radius:6px;white-space:nowrap;">📈 Portfolio Signals →</a><a href="covered-calls.html" style="color:#38bdf8;text-decoration:none;font-size:12px;font-weight:600;border:1px solid #1e3a5f;padding:4px 10px;border-radius:6px;white-space:nowrap;">🎯 Covered Calls →</a><a href="cash-secured-puts.html" style="color:#38bdf8;text-decoration:none;font-size:12px;font-weight:600;border:1px solid #1e3a5f;padding:4px 10px;border-radius:6px;white-space:nowrap;">🪙 Cash-Secured Puts →</a><a href="agent.html" style="color:#38bdf8;text-decoration:none;font-size:12px;font-weight:600;border:1px solid #1e3a5f;padding:4px 10px;border-radius:6px;white-space:nowrap;">🤖 Trading Agent →</a><a href="strategy-guide.html" style="color:#38bdf8;text-decoration:none;font-size:12px;font-weight:600;border:1px solid #1e3a5f;padding:4px 10px;border-radius:6px;white-space:nowrap;">📚 Strategy Guide →</a>
@@ -54,29 +54,29 @@
       <h1 style="color:#f97316;font-size:22px;margin:8px 0 4px;">🎰 Long Call Opportunities</h1>
       <p style="color:#64748b;font-size:12px;margin:0 0 20px;">
         Portfolio + Nasdaq-100 + S&amp;P-500 · Score ≥ 20 · 1–25% OTM · IV capped 80% · Max ~$500/contract
-        · Filtered to live BUY-signal matches only · Updated 2026-12-17 22:35 ET
+        · Filtered to live BUY-signal matches only · Updated 2026-12-24 22:14 ET
       </p>
 
       <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px;">
         <div style="background:#111827;border:1px solid #1e293b;border-radius:10px;padding:12px 18px;">
           <div style="color:#64748b;font-size:11px;">✓ Live BUY-signal matches shown</div>
-          <div style="color:#22c55e;font-size:20px;font-weight:800;">19</div>
+          <div style="color:#22c55e;font-size:20px;font-weight:800;">81</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:10px;padding:12px 18px;">
           <div style="color:#64748b;font-size:11px;">Total scanned (score ≥ 20)</div>
-          <div style="color:#f8fafc;font-size:20px;font-weight:800;">406</div>
+          <div style="color:#f8fafc;font-size:20px;font-weight:800;">510</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:10px;padding:12px 18px;">
           <div style="color:#64748b;font-size:11px;">Avg cost/contract shown</div>
-          <div style="color:#f97316;font-size:20px;font-weight:800;">$453</div>
+          <div style="color:#f97316;font-size:20px;font-weight:800;">$634</div>
         </div>
       </div>
 
       <div style="background:#1c1207;border:1px solid #78350f;border-radius:10px;padding:12px 16px;margin-bottom:14px;font-size:12px;color:#fbbf24;">
         Only tickers currently at BUY in this run's signal scan are shown below — the option setup
         and the technical signal agree, which is the highest-conviction combo and the safest place to
-        start "right away." 374 other candidate(s) passed the options filter alone
-        (liquidity, affordability, upside, IV) with no signal confirmation, and 13 more
+        start "right away." 385 other candidate(s) passed the options filter alone
+        (liquidity, affordability, upside, IV) with no signal confirmation, and 44 more
         had a live BUY signal but were excluded because their cost exceeds the modeled max profit at a
         +20% rally — they can't profit even in the tool's best case. None of these are shown below.
       </div>
@@ -93,7 +93,7 @@
         <div style="margin-bottom:36px;">
           <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:4px;flex-wrap:wrap;">
             <h2 style="color:#f97316;font-size:18px;margin:0;">Weekly</h2>
-            <span style="color:#475569;font-size:12px;">7–14 days to expiry · 8 candidate(s)</span>
+            <span style="color:#475569;font-size:12px;">7–14 days to expiry · 33 candidate(s)</span>
           </div>
           <div style="background:#0b1220;border:1px solid #1e293b;border-radius:10px;padding:12px 16px;margin-bottom:14px;">
             <div style="color:#94a3b8;font-size:11px;font-weight:700;margin-bottom:6px;">HOW TO PLAY WEEKLY</div>
@@ -102,137 +102,537 @@
           <div style="display:flex;flex-wrap:wrap;gap:12px;">
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">DG</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CI</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-24 · 7d · strike $146.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $267.5</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$61</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$146.61</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+4.4%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,192</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">36.3%</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$175</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$269.25</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+1.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$4,840</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">21.4%</div>
             <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">54</div>
           </div>
-          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 39</div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 38</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CMG</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PGR</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-24 · 7d · strike $36.5</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $235.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$8</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$36.58</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+5.8%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$493</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">37.1%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">90</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$60</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$235.6</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+2.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$4,095</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">17.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">59</div>
           </div>
-          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 41</div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 44</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">VLO</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">HUM</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-24 · 7d · strike $372.5</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $440.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$95</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$373.45</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+7.5%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$4,354</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">46.0%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">52</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$480</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$444.8</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+2.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$7,733</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">33.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">104</div>
           </div>
-          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 36</div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 24</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CAH</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">ARES</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-24 · 7d · strike $285.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $134.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$62</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$285.62</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+8.1%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,160</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">48.9%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">58</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$145</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$135.45</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+2.4%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,332</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">34.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">85</div>
           </div>
-          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 36</div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 37</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
             <div style="font-size:16px;font-weight:800;color:#f8fafc;">AAPL</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 14d · strike $360.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $355.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$42</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$355.42</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+2.8%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$5,938</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">16.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">13,307</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 52</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">BRK-B</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $605.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$12</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$605.12</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+2.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$10,029</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">11.9%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">87</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 47</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">MDT</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $97.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
             <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$14</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$360.14</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+9.6%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,434</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">23.9%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">4,735</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$97.14</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+3.1%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,597</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">18.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">532</div>
           </div>
-          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 48</div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 45</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">DE</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $660.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$175</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$661.75</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+3.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$10,774</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">24.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">79</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 37</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">XOM</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $165.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$31</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$165.31</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+3.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,688</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">20.1%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">785</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 45</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PM</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $190.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$30</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$190.3</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+3.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,094</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">20.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">51</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 44</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">APO</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $120.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$57</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$120.57</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+3.3%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,948</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">30.2%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">104</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 41</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PYPL</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $59.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$12</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$59.12</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+3.4%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$948</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">22.1%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">315</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 45</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CCL</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $31.5</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$10</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$31.6</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+3.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$501</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">26.4%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">189</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 44</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">JPM</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $325.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$9</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$325.09</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+4.4%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$4,871</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">16.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">700</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 46</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">FTNT</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $210.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$147</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$211.47</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+4.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,110</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">39.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">95</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 35</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">UAL</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $113.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$35</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$113.35</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+4.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,660</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">31.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">255</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 42</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">TMO</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $765.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$105</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$766.05</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+5.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$10,787</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">31.4%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">55</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 38</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">JCI</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $150.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$38</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$150.38</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+5.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,046</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">39.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">205</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 40</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">UNH</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $370.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$11</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$370.11</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+5.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$5,031</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">22.9%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">130</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 44</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
             <div style="font-size:16px;font-weight:800;color:#f8fafc;">CVNA</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-24 · 7d · strike $84.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $85.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$25</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$84.25</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+9.8%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$784</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">49.5%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">56</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$26</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$85.26</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+5.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,152</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">36.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">270</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 43</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">DAL</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $89.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$11</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$89.11</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+5.8%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,199</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">28.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">74</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 43</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">NEM</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $115.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$23</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$115.23</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+6.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,520</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">33.4%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">86</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 41</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">AIG</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $82.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$38</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$82.38</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+6.4%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,054</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">53.7%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">93</div>
           </div>
           <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 37</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CSCO</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">BAX</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 14d · strike $140.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $28.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$16</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$140.16</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+11.9%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,010</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">38.9%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">133</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$20</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$28.2</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+6.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$352</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">66.2%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">1,182</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 35</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PSX</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $270.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$28</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$270.28</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+6.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,309</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">34.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">60</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 41</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CRM</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $167.5</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$20</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$167.7</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+7.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,030</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">32.5%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">234</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 41</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">MSFT</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $500.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$10</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$500.1</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+7.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$5,986</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">24.3%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">15,462</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 51</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">APH</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $85.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$12</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$85.12</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+8.5%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$904</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">45.5%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">271</div>
           </div>
           <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 39</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">NOW</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PANW</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-24 · 7d · strike $88.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $550.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$13</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$88.13</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+16.1%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$296</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">52.8%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">694</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$55</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$550.55</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+9.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$5,059</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">42.1%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">152</div>
           </div>
-          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 36</div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 38</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">TSLA</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $440.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$6</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$440.06</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+11.8%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,216</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">34.2%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">11,527</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 46</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CNC</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $72.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$28</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$72.28</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+12.3%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$494</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">63.5%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">51</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 34</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">AMD</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $550.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$28</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$550.28</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+14.4%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,704</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">48.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">1,184</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 37</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">MRNA</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2026-12-31 · 7d · strike $290.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$76</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$290.76</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+15.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,027</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">69.7%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">146</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#f97316;font-weight:700;">Score 30</div>
         </div></div>
         </div>
         <div style="margin-bottom:36px;">
           <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:4px;flex-wrap:wrap;">
             <h2 style="color:#22d3ee;font-size:18px;margin:0;">Monthly</h2>
-            <span style="color:#475569;font-size:12px;">30–60 days to expiry · 3 candidate(s)</span>
+            <span style="color:#475569;font-size:12px;">30–60 days to expiry · 28 candidate(s)</span>
           </div>
           <div style="background:#0b1220;border:1px solid #1e293b;border-radius:10px;padding:12px 16px;margin-bottom:14px;">
             <div style="color:#94a3b8;font-size:11px;font-weight:700;margin-bottom:6px;">HOW TO PLAY MONTHLY</div>
@@ -241,49 +641,449 @@
           <div style="display:flex;flex-wrap:wrap;gap:12px;">
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CSCO</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">DRI</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-01-22 · 36d · strike $135.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $250.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$206</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$137.06</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+9.5%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,320</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">39.6%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">87</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$730</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$257.3</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+5.1%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,653</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">26.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">563</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 24</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">VRSN</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $350.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1275</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$362.75</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+6.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$4,809</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">32.2%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">81</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 22</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CPAY</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $480.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1965</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$499.65</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+6.1%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$6,537</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">35.1%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">116</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 22</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PYPL</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-01-29 · 36d · strike $60.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$89</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$60.89</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+6.5%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$771</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">28.4%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">235</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 40</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CCL</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-01-29 · 36d · strike $32.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$65</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$32.65</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+7.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$396</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">33.3%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">51</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 39</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">WAT</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $500.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$2040</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$520.4</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+7.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$6,294</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">37.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">198</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">MNST</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $49.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$42</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$49.42</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+11.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$400</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">127</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 40</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">TMO</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $800.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1190</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$811.9</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+11.5%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$6,202</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">33.7%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">101</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">BRK-B</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $660.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$32</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$660.32</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+12.3%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$4,509</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">16.1%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">71</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 43</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PGR</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $260.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$55</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$260.55</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+13.1%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,600</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">22.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">172</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 41</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">SPGI</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $530.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$253</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$532.53</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+13.3%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,165</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">26.3%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">76</div>
           </div>
           <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 32</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CVNA</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-01-29 · 36d · strike $90.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$144</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$91.44</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+13.4%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$534</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">48.5%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">75</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 32</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">AIG</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $87.5</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$38</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$87.88</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+13.5%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$504</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">26.2%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">191</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 41</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">DAL</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-01-29 · 36d · strike $95.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$78</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$95.78</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+13.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$532</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">37.9%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">67</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 37</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">ADM</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $70.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$47</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$70.47</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+13.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$380</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">28.2%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">352</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 40</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">ALL</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $300.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$125</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$301.25</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+14.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,587</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">25.9%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">263</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 37</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">TRGP</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $360.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$250</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$362.5</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+14.5%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,732</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">31.9%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">106</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 31</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CNC</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-01-29 · 36d · strike $73.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$76</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$73.76</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+14.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$346</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">49.1%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">148</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 34</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
             <div style="font-size:16px;font-weight:800;color:#f8fafc;">AAPL</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-01-22 · 36d · strike $375.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $400.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$20</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$375.2</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+14.1%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,928</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">22.7%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">1,254</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$72</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$400.72</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+15.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,408</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">23.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">27,608</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 51</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">BAX</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $30.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$65</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$30.65</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+16.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$107</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">50.7%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">34,781</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 48</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">MDT</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $110.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$16</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$110.16</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+16.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$295</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">23.3%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">2,236</div>
           </div>
           <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 42</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CMG</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">JPM</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-01-22 · 36d · strike $41.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $365.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$11</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$41.11</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+18.9%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$40</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">36.4%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">91</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$35</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$365.35</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+17.3%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$845</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">22.4%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">404</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 41</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CI</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $310.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$125</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$311.25</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+17.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$640</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">31.3%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">73</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 35</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PH</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $1120.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$425</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$1124.25</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+17.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,259</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">33.5%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">56</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 23</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">MCO</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $570.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$135</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$571.35</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+17.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,125</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">367</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 35</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">ARES</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $155.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$150</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$156.5</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+18.3%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$227</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">40.5%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">67</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 32</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">XOM</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $190.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$31</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$190.31</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+18.8%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$188</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">25.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">16,184</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 46</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PM</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-02-19 · 57d · strike $220.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$43</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$220.43</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+19.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$81</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.4%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">613</div>
           </div>
           <div style="margin-top:10px;font-size:10px;color:#22d3ee;font-weight:700;">Score 39</div>
         </div></div>
@@ -291,7 +1091,7 @@
         <div style="margin-bottom:36px;">
           <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:4px;flex-wrap:wrap;">
             <h2 style="color:#a78bfa;font-size:18px;margin:0;">LEAPS</h2>
-            <span style="color:#475569;font-size:12px;">90–180 days to expiry · 8 candidate(s)</span>
+            <span style="color:#475569;font-size:12px;">90–180 days to expiry · 20 candidate(s)</span>
           </div>
           <div style="background:#0b1220;border:1px solid #1e293b;border-radius:10px;padding:12px 16px;margin-bottom:14px;">
             <div style="color:#94a3b8;font-size:11px;font-weight:700;margin-bottom:6px;">HOW TO PLAY LEAPS</div>
@@ -300,131 +1100,323 @@
           <div style="display:flex;flex-wrap:wrap;gap:12px;">
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">TMO</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">GRMN</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-03-19 · 92d · strike $720.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 113d · strike $290.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$4560</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$765.6</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+7.5%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$8,886</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">36.9%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">195</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1835</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$308.35</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+7.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,450</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">34.3%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">78</div>
           </div>
-          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 22</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">STE</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">BLK</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-03-19 · 92d · strike $250.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 113d · strike $1180.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$2203</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$272.03</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+10.1%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,459</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">0.8%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">163</div>
-          </div>
-          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 28</div>
-        </div>
-        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">WEC</div>
-            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
-          </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 120d · strike $125.0</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$135</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$126.35</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+10.7%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,064</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">23.9%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">224</div>
-          </div>
-          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 38</div>
-        </div>
-        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CPRT</div>
-            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
-          </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-03-19 · 92d · strike $35.0</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$152</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$36.52</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+12.1%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$256</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">40.7%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">5,184</div>
-          </div>
-          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 35</div>
-        </div>
-        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">ALLE</div>
-            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
-          </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-03-19 · 92d · strike $200.0</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$357</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$203.57</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+13.3%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,196</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">33.3%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">54</div>
-          </div>
-          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 26</div>
-        </div>
-        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">MNST</div>
-            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
-          </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-03-19 · 92d · strike $50.0</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$65</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$50.65</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+15.6%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$192</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">34.0%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">225</div>
-          </div>
-          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 38</div>
-        </div>
-        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">DG</div>
-            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
-          </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-03-19 · 92d · strike $160.0</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$396</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$163.96</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+16.8%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$457</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">41.4%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">170</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$5565</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$1235.65</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+8.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$13,479</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.2%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">82</div>
           </div>
           <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 23</div>
         </div>
         <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <div style="font-size:16px;font-weight:800;color:#f8fafc;">RSG</div>
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">ITW</div>
             <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
           </div>
-          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 120d · strike $280.0</div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $290.0</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
-            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$212</div>
-            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$282.12</div>
-            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+17.1%</div>
-            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$692</div>
-            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">27.2%</div>
-            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">116</div>
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1470</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$304.7</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+8.4%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$3,263</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">25.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">142</div>
           </div>
-          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 33</div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 23</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">EVRG</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $90.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$225</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$92.25</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+9.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$929</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">19.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">63</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 35</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">DRI</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 113d · strike $260.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$865</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$268.65</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#4ade80;font-weight:800;">+9.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,518</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.1%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">79</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 22</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">AME</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $250.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1705</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$267.05</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+10.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,269</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">32.5%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">134</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">DE</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $650.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$5945</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$709.45</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+10.6%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$6,004</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">37.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">63</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 20</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">TMO</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $740.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$6605</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$806.05</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+10.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$6,787</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">36.8%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">51</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">TRGP</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $330.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$2400</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$354.0</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+11.8%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,582</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">35.3%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">80</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">BXP</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 113d · strike $70.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$142</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$71.42</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+11.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$520</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">34.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">146</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 35</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">VRSN</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $360.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$2300</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$383.0</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+11.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,784</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">33.5%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">252</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PH</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-05-21 · 148d · strike $1010.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$6005</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$1070.05</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+12.0%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$7,679</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">35.2%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">132</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">D</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 113d · strike $75.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$50</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$75.5</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+12.7%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$488</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">20.1%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">147</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 42</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">SPGI</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-05-21 · 148d · strike $520.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1525</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$535.25</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+13.8%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$2,893</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.6%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">56</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CAH</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $310.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1135</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$321.35</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+15.2%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,327</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.9%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">205</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">EOG</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 113d · strike $170.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$258</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$172.58</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+16.8%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$468</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">33.0%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">82</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 30</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">MCO</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-05-21 · 148d · strike $560.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$1035</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$570.35</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+17.5%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$1,225</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.7%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">140</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 21</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">AIG</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $90.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$132</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$91.32</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+17.9%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$160</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.3%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">369</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 35</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">PGR</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-06-17 · 175d · strike $270.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$265</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$272.65</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+18.3%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$390</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">22.7%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">2,877</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 32</div>
+        </div>
+        <div style="background:#111827;border:1px solid #1e293b;border-radius:12px;padding:14px 16px;min-width:240px;flex:1 1 240px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <div style="font-size:16px;font-weight:800;color:#f8fafc;">CI</div>
+            <div style="font-size:10px;color:#4ade80;white-space:nowrap;">Portfolio</div>
+          </div>
+          <div style="font-size:11px;color:#64748b;margin-bottom:10px;">2027-04-16 · 113d · strike $310.0</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12px;">
+            <div style="color:#94a3b8;">Cost/contract</div><div style="color:#f97316;font-weight:700;">$360</div>
+            <div style="color:#94a3b8;">Breakeven</div><div style="color:#f8fafc;">$313.6</div>
+            <div style="color:#94a3b8;font-weight:700;">Need to move</div><div style="color:#fbbf24;font-weight:800;">+18.5%</div>
+            <div style="color:#64748b;">Max profit@+15%</div><div style="color:#94a3b8;">$405</div>
+            <div style="color:#94a3b8;">IV</div><div style="color:#e2e8f0;">29.7%</div>
+            <div style="color:#94a3b8;">OI</div><div style="color:#e2e8f0;">62</div>
+          </div>
+          <div style="margin-top:10px;font-size:10px;color:#a78bfa;font-weight:700;">Score 26</div>
         </div></div>
         </div>
 
